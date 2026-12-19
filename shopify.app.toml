@@ -28,3 +28,9 @@ url = "https://boko-reco-public.replit.app/proxy"
 subpath = "reco"
 prefix = "apps"
 
+
+[network_access]
+# Storefront code (theme app extension blocks) only calls the shop's own domain
+# (/apps/reco App Proxy, /cart, /products) plus Google Fonts for the optional
+# font setting. https://shopify.dev/docs/apps/build/security/storefront/declare-network-access
+allowed_sources = [ "https://fonts.googleapis.com", "https://fonts.gstatic.com" ]
